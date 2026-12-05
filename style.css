@@ -1,0 +1,35 @@
+:root{--bg:#e7ecf0;--surface:#f6f8fa;--fg:#1d2a33;--muted:#56646e;--line:#cfd8df;--accent:#2f6672;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#121a21;--surface:#18222b;--fg:#e8eef2;--muted:#9fb0bb;--line:#2a3843;--accent:#e0a94a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:30px;line-height:1.2;margin:0 0 4px}
+h2{font-size:20px;margin:32px 0 8px}
+p,li{color:var(--fg)}
+.muted,.meta{color:var(--muted);font-size:15px;margin:0}
+a{color:var(--accent)}
+ul{padding-left:22px}
+footer{margin-top:48px;color:var(--muted);font-size:14px}
+
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:32px}
+.brand{font-weight:700;color:var(--accent);text-decoration:none;font-size:18px}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--muted)}
+.top nav a[aria-current]{color:var(--fg);font-weight:600}
+.lang{display:flex;gap:4px}
+.lang button{font:inherit;font-size:14px;padding:4px 12px;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.hero{display:flex;align-items:center;gap:16px;margin-bottom:16px}
+.hero img{width:72px;height:72px;border-radius:16px}
+.features li{margin:8px 0}
+.modes li{margin:6px 0}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin:16px 0;padding:0;list-style:none}
+.shots figure{margin:0}
+.shots img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);display:block}
+.shots figcaption{font-size:14px;color:var(--muted);margin-top:6px;text-align:center}
+.links{display:flex;gap:16px;flex-wrap:wrap;padding:0;list-style:none}
+[hidden]{display:none !important}
+.store{margin:0 0 20px}
+.store a{display:inline-block;padding:10px 18px;border-radius:999px;background:var(--accent);color:var(--bg);font-weight:600;text-decoration:none}
+.faq dt{font-weight:600;margin-top:12px}
+.faq dd{margin:4px 0 0;color:var(--muted)}
