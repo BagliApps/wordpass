@@ -1,6 +1,7 @@
 # Wordpass
 
-Wordpass (Kelimeyle Aç) iOS uygulamasının gizlilik ve destek sayfaları (GitHub Pages, EN + TR).
+Wordpass (Kelimeyle Aç) iOS uygulamasının tanıtım, gizlilik ve destek sayfaları (GitHub Pages, İngilizce + Türkçe + İspanyolca).
 
-- Gizlilik: https://bagliapps.github.io/wordpass/privacy (`privacy-tr.html`)
-- Destek: https://bagliapps.github.io/wordpass/support (`support-tr.html`)
+- Ana sayfa: https://bagliapps.github.io/wordpass/
+- Gizlilik: https://bagliapps.github.io/wordpass/privacy.html (`privacy-tr.html`, `privacy-es.html`)
+- Destek: https://bagliapps.github.io/wordpass/support.html (`support-tr.html`, `support-es.html`)
