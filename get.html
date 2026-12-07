@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wordpass</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+<script>
+// Share link from the app. On an iPhone with Wordpass installed the Universal Link
+// (/.well-known/apple-app-site-association on bagliapps.github.io) opens the app before this page loads;
+// otherwise this page sends iPhone/iPad to the App Store. Android tries to open the installed app
+// (wordpass://open) and falls back to Google Play. Others go to the site.
+// Set ANDROID_LIVE to true once Wordpass is live on Play (until then the Android fallback is the site).
+(function () {
+  var ANDROID_LIVE = false;
+  var ua = navigator.userAgent || "";
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var site = new URL("index.html", location.href).href;
+  var to = "index.html";
+  if (ios) to = "https://apps.apple.com/app/id6843497865";
+  else if (/Android/.test(ua)) {
+    var fallback = ANDROID_LIVE ? "https://play.google.com/store/apps/details?id=com.alperbagli.wordpass" : site;
+    to = "intent://open#Intent;scheme=wordpass;package=com.alperbagli.wordpass;S.browser_fallback_url="
+      + encodeURIComponent(fallback) + ";end";
+  }
+  location.replace(to);
+})();
+</script>
+</head>
+<body>
+<main>
+<p><a href="https://apps.apple.com/app/id6843497865">App Store</a> · <a href="index.html">Wordpass</a></p>
+</main>
+</body>
+</html>
